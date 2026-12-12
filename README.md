@@ -1,7 +1,9 @@
 <h2 align="center">Bot de gerenciamento interno do GRACE-USP (GRACEBOT)</h2>
 
 **GRACE** é uma aplicação, bot de gerenciamento desenvolvido com Node.js para o Discord, seu principal intuito é oferecer funcionalidades que *auxiliem a equipe de maneira mais rápida e eficiente, diminuindo a necessidade de trabalho manual em atividades repetitivas*.
+
  Uma das principais e críticas necessidades observadas foi a tratativa de presença de monitoria semanal, coordenada através de cada monitor de maneira manual, suscetível a erros e inconsistências, levando a diversas verificações internas e, consequentemente, sobrecarregando-os. 
+ 
  Hoje, o gerenciamento dos canais de voz para monitoria do GRACE-ICMC-USP, tem um impacto considerável no controle de entrada e saída e sob o tempo que o perfil permaneceu durante o evento, sendo um indicador crucial para presença, engajamento de alunas e mentores, assim como métricas estatísticas feitas pelo GRACE.
 
 Adicionalmente, hoje o GRACE esta caminhando para se tornar um bot mais complexo, possuindo ações de onboarding, FAQ, cargo automático e disparos de mensagens dentro de intervalos específicos.
@@ -34,8 +36,6 @@ Adicionalmente, hoje o GRACE esta caminhando para se tornar um bot mais complexo
 |   |      └── welcome.js
 |   |   ├── jobs/
 |   |      └── shooting.js
-|   |   ├── utilities/
-|   |      └── commands.js
 |   | └── v0.js
 |   | └── user.js
 |   | └── commands.js
@@ -68,12 +68,10 @@ Adicionalmente, hoje o GRACE esta caminhando para se tornar um bot mais complexo
 
 ## Futuras funcionalidades
 
-- [] Desafios 
-</br>
+- [ ] **Desafios**
 - Funcionalidade que dispara um desafio diário as participante do curso, encorajando-as a ir além do que é proposto pelos cursos.
 
-- [] Ranking de engajamento
-</br>
+- [ ] **Ranking de engajamento**
 - Comando de ranking para verificar a classificação semanal expressa pela quantidade de tempo nos canais de voz, em ordem descrescente. 
 
 ## Pré Requisitos
