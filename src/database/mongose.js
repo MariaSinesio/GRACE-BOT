@@ -1,8 +1,11 @@
 const { MongoClient } = require('mongodb'); ///cuidado, usa-se aqui common js
-const {db} = require('./config.json');
+const dotenv = require('dotenv');
+const path = require('path');
 
 
-const client = new MongoClient(db);
+dotenv.config({ path: path.resolve(__dirname, '../../.env') });
+
+const client = new MongoClient(process.env.DB);
 
 async function connectToMongoDB() {
   try {

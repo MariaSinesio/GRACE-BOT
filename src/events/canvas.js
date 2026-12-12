@@ -62,26 +62,4 @@ async function gerarImagemPerfil(member) {
 module.exports = { gerarImagemPerfil };
 
 
-// 	context.drawImage(background, 0, 0, canvas.width, canvas.height);
-
-// 	const { body } = await request(message.author.displayAvatarURL({ extension: 'jpg' }));
-// 	const avatar = await Canvas.loadImage(await body.arrayBuffer());
-
-//     console.log("Passou segunda etapa");
-
-// 	// const avatar = await Canvas.loadImage(member.author.displayAvatarURL({ extension: 'jpg' }));
-//     context.font = "semibold 64px League Spartan"
-//     context.fillStyle = '#ffffff';
-//     context.fillText(`Bem vinda, ${message.author.username}`, 216, 83); 
-
-// 	context.drawImage(avatar, 25, 0, 200, canvas.height);
-
-//     console.log("Até aqui tudo certo");
-
-// 	const attachment = new AttachmentBuilder(await canvas.encode('png'), { name: 'profile-image.png' });
-
-// 	await message.channel.send({files: [attachment]});
-//     }
-//  }
-// }
 
