@@ -2,7 +2,7 @@ const { Client, GatewayIntentBits} = require('discord.js'); // Importa as classe
 const fs = require('node:fs');
 const path = require('node:path');
 const {token} = require('../config.json');
-const { connectToMongoDB } = require('../mongose.js');
+const { connectToMongoDB } = require('./database/mongose.js');
 
 
 const client = new Client({ 
@@ -16,7 +16,6 @@ const client = new Client({
         
 const pathEvent = [ // solução para ler mais pastas
     path.join(__dirname, 'events'),
-    path.join(__dirname, 'utilities'),
     __dirname
 ]
 for (const pathAc of pathEvent) {
@@ -26,9 +25,11 @@ for (const pathAc of pathEvent) {
      const event = require(files);
      if(file === 'index.js') continue;
      if (event.once) {
+        if (event.name && event.execute) {
         client.once(event.name, (...args) => event.execute(...args)); // esse ... é operador rest que permite que a função aceite infinitos argumentos
     } else {
          client.on(event.name, (...args) => event.execute(...args));
+        }
     }
  }
 }
@@ -37,6 +38,7 @@ for (const pathAc of pathEvent) {
 async function start(){
     await connectToMongoDB();
 }
+
 
 start();
 client.login(token);
